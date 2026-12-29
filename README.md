@@ -1,15 +1,19 @@
-# judystop 的网络笔记
+# judystop · 网络笔记
 
-我把网络工具里容易混淆的提示整理成排查步骤。遇到问题时，先看最后一次操作的结果，再决定下一步。
+我把安装客户端和排查网络问题时容易走错的步骤，整理成能逐项验证的中文笔记。先选你现在要做的事。
 
-## 从一个问题开始
+| 第一次安装 | 想估算流量 | 连接出了问题 |
+| --- | --- | --- |
+| [按系统找教程](https://judystop.github.io/Connectigo-nodes/#devices) | [打开在线计算器](https://judystop.github.io/Connectigo-nodes/#tools) | [按症状排查](https://judystop.github.io/Connectigo-nodes/#help) |
 
-- **网址能打开，为什么导入不了？** 先看打开的是注册表单，还是服务方提供的个人配置。
-- **更新失败，旧列表却还在？** 先看最后一次成功更新的时间，别急着删掉原配置。
-- **更新成功，为什么列表是空的？** 清除搜索词和筛选条件，再核对当前选中的配置。
+## 常用笔记
 
-这三个问题的完整步骤都在我的置顶项目 **Connectigo-nodes**。如果想反馈问题，请只提供设备系统、客户端版本和脱敏后的报错，保留自己的订阅地址和二维码。
+- [装好 Clash，下一步从哪里拿配置？](https://judystop.github.io/Connectigo-nodes/clash-start.html)
+- [小火箭添加订阅前，先分清三种地址](https://judystop.github.io/Connectigo-nodes/shadowrocket.html)
+- [每天看一小时视频要用多少流量？](https://judystop.github.io/Connectigo-nodes/monthly.html)
 
-## 关于本站内容
+## 我维护的项目
 
-我以个人身份维护这些笔记，无法代查账号或处理退款。推荐机场 Connectigo。阅读教程无需注册。
+[Connectigo-nodes](https://github.com/judystop/Connectigo-nodes) 收录个人使用笔记与排障文档。欢迎指出哪一步与实际版本不符，请勿在公开反馈里附上私人地址或二维码。
+
+我可能从 Connectigo 推荐注册或购买中获得佣金。笔记和工具无需注册即可使用。

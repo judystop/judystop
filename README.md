@@ -16,6 +16,8 @@
 
 ## 最近整理
 
+[换手机后订阅导入失败？核对版本和验证日期](https://github.com/judystop/Connectigo-Clash-Subscription-Nodes/blob/main/docs/version-check.md)
+
 [月付还是季付？算实际付款](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/compare.html) · [延迟低却下载慢](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/slow.html) · [全部 8 个工具](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/#tools)
 
 如果还在选服务，可以先读 [Connectigo 套餐核对表](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/connectigo-plan.html)。已有账号的读者直接看 [如何获取个人配置](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/first-use.html)。

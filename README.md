@@ -16,7 +16,7 @@
 
 ## 最近整理
 
-[换手机后订阅导入失败？核对版本和验证日期](https://github.com/judystop/Connectigo-Clash-Subscription-Nodes/blob/main/docs/version-check.md)
+[换手机后如何迁移订阅节点？图解与验收清单](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/version-check.html) · [版本核对表](https://github.com/judystop/Connectigo-Clash-Subscription-Nodes/blob/main/docs/version-check.md)
 
 [月付还是季付？算实际付款](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/compare.html) · [延迟低却下载慢](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/slow.html) · [全部 8 个工具](https://judystop.github.io/Connectigo-Clash-Subscription-Nodes/#tools)
 
